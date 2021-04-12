@@ -12,7 +12,7 @@ Posee cuatro LED indicadores:
 * [AUDIO] - Para indicar cuando está encendido el micrófono y se está operando con señales de audio.
 * [TEMPERATURA] - Para indicar cuando la matriz excede la temperatura máxima de operación.
 * [ACTIVIDAD] - Para observar la dinámica de la señal de audio. (Útil para la simulación) 
-
+![](https://github.com/CarSanoja/party-screen-lights/blob/development/imagenes/modos_sin_audio.mkv)
 Posee memoria persistente, esto permite retomar el patrón de iluminación que estaba corriendo antes de una falla de la red eléctrica.
 
 
@@ -98,7 +98,8 @@ Podrá hacer uso del botón BUT_MODE para alternar entre los siguientes modos:
 - Modo 2: Matriz en color amarillo.
 - Modo 3: Matriz en color magenta.
 
-[Ver video](https://github.com/CarSanoja/party-screen-lights/blob/development/imagenes/modos_sin_audio.mkv)
+![alt text](https://github.com/CarSanoja/party-screen-lights/blob/development/imagenes/modos_sin_audio.mkv?raw=true)
+
 ### Controlado por audio: 
 Aquí el led LED_AUDIO se encuentra encendido. 
 Para probar al Speaker podrá hacer uso del potenciometro conectado en su extremo izquiedo, con el que podrá ajustar el volúmen. 

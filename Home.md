@@ -98,7 +98,7 @@ Podrá hacer uso del botón BUT_MODE para alternar entre los siguientes modos:
 - Modo 2: Matriz en color amarillo.
 - Modo 3: Matriz en color magenta.
 
-![alt text](https://github.com/CarSanoja/party-screen-lights/blob/development/imagenes/modos_sin_audio.mkv?raw=true)
+![alt text](https://github.com/CarSanoja/party-screen-lights/blob/development/imagenes/modos_sin_audio.mkv)
 
 ### Controlado por audio: 
 Aquí el led LED_AUDIO se encuentra encendido. 
